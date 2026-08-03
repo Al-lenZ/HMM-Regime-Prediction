@@ -1,0 +1,20 @@
+{
+  "train_start": "2006-08-04",
+  "train_end": "2024-12-31",
+  "n_train_rows": 962,
+  "embargo_weeks": 8,
+  "n_init_restarts": 15,
+  "train_log_likelihood": -2698.04604118567,
+  "feature_columns": [
+    "bottom_turnover_top3_mean_13w",
+    "realized_ic_mean_52w",
+    "drawdown_26w",
+    "breadth_mean_13w"
+  ],
+  "state_names": {
+    "0": "weak_momentum",
+    "1": "choppy_momentum",
+    "2": "strong_momentum"
+  },
+  "version": "1.0"
+}
